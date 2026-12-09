@@ -139,7 +139,7 @@ const webkit_gadget_offsets = new Map(Object.entries({
     [jop3]: 0x000000000035fc94, // `48 8b 50 18 48 8b 07 ff 50 10`
     [jop4]: 0x00000000002b7a9c, // `52 ff 20`
     [jop5]: 0x00000000000253e0, // `5c c3`
-
+    
     [ta_jop1]: 0x000000000060fd94, // `48 8b 7e 18 48 8b 07 ff 90 b8 00 00 00`
     [ta_jop2]: 0x0000000002bf3741, // `5e f5 ff 60 7c`
     [ta_jop3]: 0x000000000181e974, // `48 8b 78 08 48 8b 07 ff 60 30
@@ -343,7 +343,7 @@ export class Chain950 extends Chain950Base {
         this.textarea.scrollLeft;
         // restore vtable
         this.webcore_ta.write64(0, this.old_vtable_p);
-    }
+    }      
 }
 export const Chain = Chain950;
 

@@ -380,7 +380,7 @@ export class ChainBase {
     }
 
     push_clear_errno() {
-        throw Error('not implemented');
+        throw Error('not implemented'); 
     }
 
     // get the rax register
@@ -556,8 +556,8 @@ function load_fw_specific(version) {
     // 9.00, 9.03, 9.04
     if (0x900 <= value && value < 0x950) {
       return import("../rop/900.js");
-    }
-
+    } 
+    
     // 9.50, 9.51, 9.60
     if (0x950 <= value && value < 0x1000) {
       return import("../rop/950.js");

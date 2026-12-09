@@ -150,7 +150,7 @@ async function spawn_race_worker() {
       outs_addr = new BInt(outs_addr);
 
       fn.aio_multi_delete.invoke(ids_addr, 1, outs_addr);
-
+      
       return true;
     }`,
   );

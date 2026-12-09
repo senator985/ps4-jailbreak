@@ -131,7 +131,7 @@ const webkit_gadget_offsets = new Map(Object.entries({
     'mov qword ptr [rdi], rax; ret' : 0x000000000000613b, // `48 89 07 c3`
     'mov dword ptr [rdi], eax; ret' : 0x000000000000613c, // `89 07 c3`
     'mov dword ptr [rax], esi; ret' : 0x00000000005c3482, // `89 30 c3`
-
+  
 
     [jop2] : 0x0000000000683800,
     [jop3] : 0x0000000000303906,
@@ -341,7 +341,7 @@ export class Chain900 extends Chain900Base {
         this.textarea.scrollLeft;
         // restore vtable
         this.webcore_ta.write64(0, this.old_vtable_p);
-    }
+    }      
 }
 export const Chain = Chain900;
 
